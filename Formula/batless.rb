@@ -1,22 +1,22 @@
 class Batless < Formula
   desc "Fast, non-blocking code and text viewer inspired by bat"
   homepage "https://github.com/docdyhr/batless"
-  version "0.7.3"
+  version "0.7.4"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/docdyhr/batless/releases/download/v0.7.3/batless-aarch64-apple-darwin.tar.gz"
-      sha256 "3d0e7e5ae113df76638a766a6635438bf8321074256274daaa7ebf96650ed957"
+      url "https://github.com/docdyhr/batless/releases/download/v0.7.4/batless-aarch64-apple-darwin.tar.gz"
+      sha256 "2c43fcc1ab18e201e860dd117c24232794e2f1dcdfd1009a4435fffab3114782"
     else
-      url "https://github.com/docdyhr/batless/releases/download/v0.7.3/batless-x86_64-apple-darwin.tar.gz"
-      sha256 "b7dd49baf38a89a952c11f6475efbc23bdf7a7fd539ced2c9fdc3c945f37893e"
+      url "https://github.com/docdyhr/batless/releases/download/v0.7.4/batless-x86_64-apple-darwin.tar.gz"
+      sha256 "24e64154e00314844ae827718fe8d6947a86689a463f27d6739871de5d468818"
     end
   end
 
   on_linux do
-    url "https://github.com/docdyhr/batless/releases/download/v0.7.3/batless-x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "97a9e3f89ba4607ddb42719a486f04814f67f68b635781762e03a8f55e0a8e6f"
+    url "https://github.com/docdyhr/batless/releases/download/v0.7.4/batless-x86_64-unknown-linux-gnu.tar.gz"
+    sha256 "c4a9823b59405f158626e3e294fed264edde9c12d6460c26a91e88dc69e88257"
   end
 
   def install
