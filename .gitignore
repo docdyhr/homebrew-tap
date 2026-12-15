@@ -1,0 +1,2 @@
+# Agent worktrees (claude -w / git worktree add under .claude/worktrees)
+.claude/worktrees/
